@@ -1,0 +1,29 @@
+[
+  {
+    "id": "git",
+    "name": "Git",
+    "version": "0.2.0",
+    "description": "Browse local git repositories: status, branches, commits and diffs, with checkout and sync.",
+    "author": "p.grechikhin",
+    "download": "git.jango",
+    "icon": null
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "version": "0.1.0",
+    "description": "Your github.com pull requests, issues and repositories — browse, review, merge, and open PRs.",
+    "author": "p.grechikhin",
+    "download": "github.jango",
+    "icon": null
+  },
+  {
+    "id": "gitlab",
+    "name": "GitLab",
+    "version": "0.1.0",
+    "description": "Your corporate GitLab merge requests, issues and projects — browse, review, merge, and open MRs.",
+    "author": "p.grechikhin",
+    "download": "gl.jango",
+    "icon": null
+  }
+]
